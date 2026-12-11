@@ -58,6 +58,14 @@ export const metadata: Metadata = {
   category: "Furniture",
   alternates: { canonical: "/" },
   formatDetection: { telephone: true, address: false, email: false },
+  /* Ownership proof for the business profile. Rendered as
+     <meta name="business-profile-verification" content="..."> in <head>.
+     Leave it in place after verifying: removing it can un-verify the site. */
+  verification: {
+    other: {
+      "business-profile-verification": "jsK7eI6q3dIv29-VWiySmwsgq5d51h4Z68nx8y8W6Tg",
+    },
+  },
   robots: {
     index: true,
     follow: true,
