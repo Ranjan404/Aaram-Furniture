@@ -275,6 +275,7 @@ export function productListJsonLd({
       item: {
         "@type": "Product",
         name: product.name,
+        url: abs(`/furniture/${product.slug}`),
         description: product.description,
         category: product.category,
         image: abs(product.image.src),

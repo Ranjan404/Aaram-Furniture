@@ -286,7 +286,7 @@ filter.
 
 - **Blog to range**: contextual links inside the prose, a curated "From our
   range" block in the sidebar (`relatedLinks`), and the in-article CTA.
-- **Range to blog**: `GuidesTeaser` on the homepage, `/sofas`, `/beds` and
+- **Range to blog**: `GuidesTeaser` on the homepage, every design page, `/sofas`, `/beds` and
   `/furniture`. It matches articles by **tag**, not by slug, so a new guide
   appears on the pages it is relevant to without anyone editing a route. It
   renders nothing when no article matches.
@@ -321,7 +321,7 @@ again, build it as a dated, switchable layer and remove it when it ends.
   under `public/images/share/`, so no card is cropped to a slice of its middle
   by the platform. `og:image:alt` and `twitter:image:alt` come from the
   photograph's own alt text, not from a brand string.
-- `sitemap.xml` (50 URLs: every product, every article and every blog category)
+- `sitemap.xml` (51 URLs: every product, every article and every blog category)
   and `robots.txt`, generated. Article entries carry the article's own
   `lastModified`, not the build date.
 - Descriptive, hyphenated image filenames matching each product slug
