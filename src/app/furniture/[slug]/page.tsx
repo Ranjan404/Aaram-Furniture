@@ -21,6 +21,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import { PriceTag } from "@/components/ui/PriceTag";
 import { DownloadIcon, PhoneIcon, WhatsAppIcon } from "@/components/ui/Icons";
 import { ProductCard } from "@/components/sections/ProductCard";
+import { GuidesTeaser } from "@/components/sections/GuidesTeaser";
 import { LeadCTA } from "@/components/sections/LeadCTA";
 import Link from "next/link";
 
@@ -34,6 +35,25 @@ const groupLabels: Record<string, { name: string; path: string }> = {
   beds: { name: "Beds", path: "/beds" },
   more: { name: "Furniture", path: "/furniture" },
 };
+
+/** Which guides sit under a design, by range. Matched on article tags. */
+const groupGuides: Record<string, { tags: string[]; title: string }> = {
+  sofas: { tags: ["sofas", "measuring", "upholstery"], title: "Get the size and fabric right first." },
+  beds: { tags: ["beds", "bedroom", "storage"], title: "Check the bed size against your room." },
+  more: {
+    tags: ["made to measure", "custom furniture", "furniture care"],
+    title: "Worth reading before you order.",
+  },
+};
+
+/**
+ * Search title for a design. Sofa names such as "Terra Two-Seater" do not say
+ * what the piece is, so the noun is added; every other name already does.
+ */
+function searchTitle(product: { name: string; group: string }) {
+  const needsNoun = product.group === "sofas" && !/sofa/i.test(product.name);
+  return `${product.name}${needsNoun ? " Sofa" : ""} in ${siteConfig.serviceArea}`;
+}
 
 export async function generateMetadata({
   params,
@@ -56,7 +76,7 @@ export async function generateMetadata({
   const withCta = `${local} Call or WhatsApp for sizes.`;
 
   return buildMetadata({
-    title: `${product.name} - ${product.category}`,
+    title: searchTitle(product),
     description: withCta.length <= 158 ? withCta : local,
     path: `/furniture/${product.slug}`,
     image: product.shareImage ?? product.image,
@@ -85,6 +105,7 @@ export default async function ProductPage({ params }: PageProps<"/furniture/[slu
   if (!product) notFound();
 
   const group = groupLabels[product.group];
+  const guides = groupGuides[product.group];
   const related = getRelatedProducts(product);
 
   const breadcrumb = [
@@ -259,6 +280,8 @@ export default async function ProductPage({ params }: PageProps<"/furniture/[slu
           </div>
         </Section>
       ) : null}
+
+      <GuidesTeaser tags={guides.tags} title={guides.title} tone="ivory" ctaLabel="Read all guides" />
 
       <LeadCTA />
     </>

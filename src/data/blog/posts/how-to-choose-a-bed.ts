@@ -3,22 +3,23 @@ import type { BlogPost } from "@/lib/types";
 /** Pillar article for the bed cluster. */
 export const howToChooseABed: BlogPost = {
   slug: "how-to-choose-a-bed",
-  title: "How to choose a bed: sizes, storage and what a good frame is made of",
-  seoTitle: "How to Choose a Bed: Sizes & Storage",
+  title: "How to choose a bed in India: sizes, storage and what a good frame is made of",
+  seoTitle: "How to Choose a Bed in India: Size Guide",
   description:
-    "Indian bed sizes explained, storage versus platform beds, hydraulic and drawer mechanisms, headboard heights and how to plan a bedroom around the bed.",
+    "Queen or king? Indian bed sizes in feet, inches and cm, which size fits a 10, 11 or 12 ft room, and hydraulic versus drawer storage compared.",
   excerpt:
     "Indian bed sizes in one table, the real difference between hydraulic and drawer storage, and the frame details that decide whether a bed stays silent.",
   category: "beds-bedroom",
   tags: ["beds", "buying guide", "bedroom", "storage"],
   publishedAt: "2026-09-07",
+  updatedAt: "2026-12-27",
   image: {
     src: "/images/products/beds/serene-upholstered-king-bed.jpg",
     alt: "Channel-tufted upholstered king bed in pale grey, with a bedside table and lamp on each side",
   },
   featured: true,
   takeaways: [
-    "In India a queen is usually 60 by 78 inches and a king 72 by 78. Confirm the frame's internal dimensions before buying a mattress.",
+    "In India a queen is usually 60 by 78 inches (5 x 6.5 ft) and a king 72 by 78 (6 x 6.5 ft). Confirm the frame's internal dimensions before buying a mattress.",
     "Leave 60 cm of walking space on at least one long side, and 75 cm if a wardrobe door opens into it.",
     "Hydraulic storage holds far more; drawers are easier to use daily. Pick by what you will actually store.",
     "A silent bed is a matter of joinery and the centre support, not of price.",
@@ -39,7 +40,7 @@ export const howToChooseABed: BlogPost = {
       ],
     },
 
-    { type: "heading", level: 2, text: "Bed sizes in India" },
+    { type: "heading", level: 2, text: "Bed sizes in India, in feet, inches and cm" },
     {
       type: "paragraph",
       text: [
@@ -49,13 +50,19 @@ export const howToChooseABed: BlogPost = {
     {
       type: "table",
       caption: "Bed and mattress sizes commonly sold in India",
-      columns: ["Size", "Mattress, inches", "Mattress, cm", "Room it suits"],
+      columns: ["Size", "Feet", "Inches", "Cm", "Room it suits"],
       rows: [
-        ["Single", "36 x 75", "91 x 190", "Child's room, study, guest nook"],
-        ["Double", "48 x 75", "122 x 190", "Compact second bedroom"],
-        ["Queen", "60 x 78", "152 x 198", "Most master bedrooms in a 2BHK"],
-        ["King", "72 x 78", "183 x 198", "Master bedroom of about 12 x 12 ft or larger"],
-        ["Custom", "Made to order", "Made to order", "Awkward rooms, or anyone over 6 ft 2 in"],
+        ["Single", "3 x 6.25", "36 x 75", "91 x 190", "Child's room, study, guest nook"],
+        ["Double", "4 x 6.25", "48 x 75", "122 x 190", "Compact second bedroom"],
+        ["Queen", "5 x 6.5", "60 x 78", "152 x 198", "Most master bedrooms in a 2BHK"],
+        ["King", "6 x 6.5", "72 x 78", "183 x 198", "Master bedroom of about 12 x 12 ft or larger"],
+        ["Custom", "Made to order", "Made to order", "Made to order", "Awkward rooms, or anyone over about 6 ft 1 in"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: [
+        "The widths are fairly settled; the lengths are not. The same size name is also sold in lengths of 72, 75, 78 or 80 inches depending on the maker, so \"queen size\" on its own is not enough to order by. Ask for the length in inches as well.",
       ],
     },
     {
@@ -69,6 +76,30 @@ export const howToChooseABed: BlogPost = {
       type: "paragraph",
       text: [
         "If you are over about 6 ft 1 in, a 78 inch mattress is short. A made-to-order frame can be built 84 inches long without changing anything else about the design, which is one of the more genuinely useful reasons to have a bed made rather than bought off the floor.",
+      ],
+    },
+
+    { type: "heading", level: 2, text: "Queen or king: which fits your room" },
+    {
+      type: "paragraph",
+      text: [
+        "Measure the wall the headboard will stand against. The table shows the floor left on each side with the bed centred on that wall, taking a queen frame as 165 to 185 cm wide overall and a king as 195 to 215 cm.",
+      ],
+    },
+    {
+      type: "table",
+      caption: "Space left on each side of a centred bed, by headboard wall",
+      columns: ["Headboard wall", "Queen, each side", "King, each side", "Better choice"],
+      rows: [
+        ["10 ft (305 cm)", "60 to 70 cm", "45 to 55 cm", "Queen"],
+        ["11 ft (335 cm)", "75 to 85 cm", "60 to 70 cm", "Queen, or a king with sliding wardrobe doors"],
+        ["12 ft (366 cm)", "90 to 100 cm", "75 to 85 cm", "Either"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Take the depth of any wardrobe on a side wall off the room width first. A 60 cm deep wardrobe turns a 12 ft room into roughly a 10 ft one, which is why a king that fits on paper so often does not fit in practice.",
       ],
     },
 
@@ -106,6 +137,16 @@ export const howToChooseABed: BlogPost = {
       type: "paragraph",
       text: [
         "This is the real decision, and it is about how the room is used rather than about how the bed looks.",
+      ],
+    },
+    {
+      type: "table",
+      caption: "Hydraulic, drawer and platform beds compared",
+      columns: ["Base", "Storage", "Everyday access", "Best for"],
+      rows: [
+        ["Hydraulic lift-up", "Most", "Slow: the whole platform lifts", "Quilts, suitcases, seasonal things"],
+        ["Drawers", "Moderate", "Easy: one drawer at a time", "Bedding and clothes in regular use"],
+        ["Platform", "None", "Not applicable", "Rooms with enough wardrobe space"],
       ],
     },
     { type: "heading", level: 3, text: "Hydraulic lift-up storage" },
@@ -253,13 +294,13 @@ export const howToChooseABed: BlogPost = {
       id: "queen-vs-king-india",
       question: "What is the difference between a queen and a king bed in India?",
       answer:
-        "A queen mattress in India is usually 60 by 78 inches and a king 72 by 78 inches, so a king is a foot wider at the same length. Indian sizes differ from American ones, where a king is 76 by 80 inches, so check the frame's internal dimensions before ordering a mattress or bedding.",
+        "A queen mattress in India is usually 60 by 78 inches (5 by 6.5 ft) and a king 72 by 78 inches (6 by 6.5 ft), so a king is a foot wider at the same length. Indian sizes differ from American ones, where a king is 76 by 80 inches, so check the frame's internal dimensions before ordering a mattress or bedding.",
     },
     {
       id: "bed-size-for-12x12-room",
       question: "Will a king bed fit in a 12 by 12 ft bedroom?",
       answer:
-        "Usually yes. A king frame is about 195 to 215 cm wide overall, which leaves roughly 60 to 70 cm on each side of a 12 ft wall for walking and side tables. It gets tight if a wardrobe with hinged doors opens onto one of those sides, in which case a queen or sliding wardrobe doors is the better combination.",
+        "Usually yes. A king frame is about 195 to 215 cm wide overall, which leaves roughly 75 to 85 cm on each side of a 12 ft wall for walking and side tables. It gets tight if a wardrobe stands on one of those sides, in which case a queen or sliding wardrobe doors is the better combination.",
     },
     {
       id: "hydraulic-vs-drawer-storage",
